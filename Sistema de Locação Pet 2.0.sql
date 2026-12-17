@@ -236,11 +236,11 @@ BEGIN
 END //
 DELIMITER ;
 
-CALL FINISH_RENTAL(1);
+CALL FINISH_RENTAL(2);
 
 UPDATE RENTALS
 SET STATUS = TRUE
-WHERE RENTAL_ID = 1;
+WHERE RENTAL_ID = 2;
 
 SELECT * FROM RENTALS;
 
@@ -342,6 +342,15 @@ END //
 DELIMITER ;
 
 CALL ACTIVE_RENTALS();
+
+
+/*5. Como melhorar o faturamento do app? & 6. Como fazer mais pessoas usarem o app? 
+Conforme a apresentação no Power BI, considerando o cenário de que Michele está começando agora seu app 
+com poucos cliente e poucas opções de animais, aumentando sua disponibilidade de Pets como por exemplo ter
+Gatos, Pássaros e Tartarugas para aluguel, ela conseguiria atingir um público alvo maior e consequentemente,
+melhorar o faturamento.
+*/
+
 
 
 
